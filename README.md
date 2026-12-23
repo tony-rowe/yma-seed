@@ -1,0 +1,1 @@
+# Yma survival seeds (encrypted)
